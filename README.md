@@ -1,75 +1,18 @@
-# React + TypeScript + Vite
+# Portofolio — M. Azmi Al Fadillah
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website portofolio pribadi yang dirancang untuk menampilkan profil, perjalanan karier, proyek, keahlian teknologi, sertifikasi, dan informasi kontak secara interaktif.
 
-Currently, two official plugins are available:
+**Live Website:** https://azmii-portofolio.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tentang Proyek
 
-## React Compiler
+Portofolio ini dibuat sebagai etalase digital untuk memperkenalkan karya dan pengalaman pengembangan web maupun aplikasi secara langsung kepada pengunjung, rekruter, maupun klien.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Beberapa hal utama yang ditampilkan di dalamnya:
+- **Profil & Tentang Saya:** Ringkasan latar belakang, fokus keahlian, serta CV terbaru yang dapat diunduh langsung.
+- **Layanan & Teknologi:** Gambaran layanan yang ditawarkan serta daftar teknologi yang dikuasai.
+- **Perjalanan (Experience):** Riwayat pengalaman organisasi, magang, hingga proyek skripsi dalam tampilan timeline interaktif.
+- **Proyek:** Galeri proyek pilihan lengkap dengan deskripsi teknologi yang digunakan serta tautan ke repositori GitHub dan demo live.
+- **Sertifikasi:** Daftar lisensi dan sertifikasi yang telah diraih beserta dokumen pendukungnya.
+- **Kontak:** Akses cepat untuk terhubung melalui email, WhatsApp, GitHub, dan LinkedIn.
+- **Panel Admin Terintegrasi:** Memungkinkan pengelolaan seluruh data portofolio (profil, proyek, pengalaman, sertifikasi, dan analitik kunjungan) secara dinamis tanpa perlu mengubah kode secara manual.
